@@ -247,12 +247,6 @@
 
 /*
  * crfrsr design-system theming for pokedex lives in src/theme.ts, applied by
- * the shared ThemeProvider at runtime. Only component-level knobs that aren't
- * theme tokens are set here.
+ * the shared ThemeProvider at runtime. Components are consumed exactly as the
+ * library ships them — no --crfrsr-* overrides here.
  */
-:root {
-  /* Secondary button = neutral gray (old .btn-secondary: gray-200/300, gray-900 text). */
-  --crfrsr-btn-secondary-bg: #e5e7eb;
-  --crfrsr-btn-secondary-bg-hover: #d1d5db;
-  --crfrsr-btn-secondary-color: #111827;
-}
