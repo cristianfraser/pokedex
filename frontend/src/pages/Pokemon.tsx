@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react'
 import { useWindowVirtualizer } from '@tanstack/react-virtual'
-import { Button } from '@crfrsr/ui'
+import { Button, Input } from '@crfrsr/ui'
 import TypePill from '../components/TypePill'
 import BlurImage from '../components/BlurImage'
 import { usePokemonList, PokemonDetail } from '../queries/pokemon'
@@ -208,12 +208,12 @@ const Pokemon = () => {
                 </h1>
               </div>
               <div className="max-w-md">
-                <input
+                <Input
                   type="text"
                   placeholder="Search Pokémon..."
+                  aria-label="Search Pokémon"
                   value={searchTerm}
                   onChange={e => setSearchTerm(e.target.value)}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
                 />
               </div>
               <p className="mt-2 text-sm text-gray-600">
