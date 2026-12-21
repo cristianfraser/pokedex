@@ -1,0 +1,48 @@
+<!doctype html>
+<!--
+  Source of public/og-image.png (1200x630). Not served: Vite only builds index.html.
+  Regenerate from frontend/:
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless \
+      --hide-scrollbars --window-size=1200,630 --screenshot=public/og-image.png \
+      "file://$PWD/og/og-image.html"
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: 'PKMN RBYGSC'; src: url('../public/PKMN RBYGSC.ttf') format('truetype'); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: radial-gradient(ellipse at 30% 0%, #1f2937 0%, #0b0f17 70%);
+    color: #f9fafb;
+    font-family: 'PKMN RBYGSC', sans-serif;
+    padding: 64px 72px;
+    display: flex; flex-direction: column;
+  }
+  h1 { font-size: 76px; font-weight: normal; letter-spacing: 2px; }
+  p { margin-top: 26px; font-size: 26px; line-height: 1.6; color: #d1d5db; max-width: 900px; }
+  .team { margin-top: auto; display: flex; gap: 14px; }
+  .slot {
+    width: 166px; height: 166px; border-radius: 20px;
+    background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.12);
+    display: grid; place-items: center;
+  }
+  .slot img { width: 148px; height: 148px; object-fit: contain; }
+  .url { position: absolute; right: 72px; top: 82px; font-size: 20px; color: #9ca3af; }
+</style>
+</head>
+<body>
+  <div class="url">poketeam.crfrsr.io</div>
+  <h1>Pokéteam</h1>
+  <p>Build your Pokémon team and see how it performs against others.</p>
+  <div class="team">
+    <div class="slot"><img src="../public/pokemon/0005-charmeleon-official-artwork.png" alt="" /></div>
+    <div class="slot"><img src="../public/pokemon/0150-mewtwo-official-artwork.png" alt="" /></div>
+    <div class="slot"><img src="../public/pokemon/0025-pikachu-official-artwork.png" alt="" /></div>
+    <div class="slot"><img src="../public/pokemon/0094-gengar-official-artwork.png" alt="" /></div>
+    <div class="slot"><img src="../public/pokemon/0009-blastoise-official-artwork.png" alt="" /></div>
+    <div class="slot"><img src="../public/pokemon/0149-dragonite-official-artwork.png" alt="" /></div>
+  </div>
+</body>
+</html>
