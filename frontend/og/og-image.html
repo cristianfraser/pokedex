@@ -1,10 +1,11 @@
 <!doctype html>
 <!--
-  Source of public/og-image.png (1200x630). Not served: Vite only builds index.html.
-  Regenerate from frontend/:
+  Source of public/og-image.jpg (1200x630, JPEG q82). Not served: Vite only builds index.html.
+  Regenerate from frontend/ (headless Chrome screenshots PNG only; sharp makes the JPEG):
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless \
-      --hide-scrollbars --window-size=1200,630 --screenshot=public/og-image.png \
+      --hide-scrollbars --window-size=1200,630 --screenshot=/tmp/og-image.png \
       "file://$PWD/og/og-image.html"
+    node -e "require('sharp')('/tmp/og-image.png').jpeg({ quality: 82, mozjpeg: true }).toFile('public/og-image.jpg')"
 -->
 <html lang="en">
 <head>
